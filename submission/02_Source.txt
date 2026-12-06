@@ -1,3 +1,2 @@
 Repository: https://github.com/Togzhan077/tsis01-24B031098
-Vibe coding platform: OpenAI Codex (ChatGPT Work)
-Vibe project URL: share link pending if required by the course.
+Vibe coding platform: ChatGPT (OpenAI Codex)

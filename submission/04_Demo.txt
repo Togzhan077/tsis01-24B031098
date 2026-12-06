@@ -1,4 +1,4 @@
 URL: https://togzhan-tsis01.free.nf/
-Commit: v1.0 (pending final release)
+Commit: v1.0
 Test credentials: not required
-Known limitations: Hosted mobile evidence, peer usability testing, and teacher feedback are pending.
+Known limitations: Public site tested on desktop and reviewed on an iPhone. Exact 375 CSS pixel measurements were recorded on the local build.
