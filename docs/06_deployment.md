@@ -4,9 +4,11 @@ Public launch date: 6 December 2026 (UTC+5).
 Public URL: https://togzhan-tsis01.free.nf/
 Repository: https://github.com/Togzhan077/tsis01-24B031098
 
-Uploaded index.html, ru.html, en.html and styles.css to the InfinityFree htdocs directory. The file manager listed all four uploaded files. The public HTTPS URL opened in Chromium. Switching from Kazakh to Russian and then English loaded the expected document language, localized title, all eight content sections and the shared stylesheet. Each page fit the tested 1348 CSS pixel viewport.
+Uploaded 24 localized HTML pages, styles.css and the approved portrait to the InfinityFree htdocs directory. On 6 December 2026, the redesigned portfolio was verified over HTTPS in desktop Chromium. All three homepages showed the burgundy design and portrait. Education opened as its own page. The coursework page showed five semesters and 29 entries, and the Projects page showed the two projects and the SkillSwap repository link.
 
-The local 375 px browser checks are recorded in docs/tests.csv. The hosted 375 px run and hosted screenshots are pending. The browser's first visit added the hosting service's i=1 query parameter. The canonical submission URL is the HTTPS root.
+Release review URL: https://togzhan-tsis01.free.nf/?portfolio=5
+
+The browser had cached the previous HTML and stylesheet. The revised links and language forms carry a version parameter to open the current pages. The local 375 px browser checks are recorded in docs/tests.csv. Hosted 375 px screenshots are pending.
 
 The site needs static file hosting only. Login and test credentials are unnecessary.
 

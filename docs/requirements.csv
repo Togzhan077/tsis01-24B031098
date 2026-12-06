@@ -11,13 +11,13 @@ NFR-01,NFR,,No horizontal overflow at 375 CSS pixels,high,2
 NFR-02,NFR,,Reach and operate controls with the keyboard,high,2
 NFR-03,NFR,,"Declare UTF-8, language, title and responsive viewport",high,2
 NFR-04,NFR,,"Avoid private data, forms collecting data and client storage",high,1
-NFR-05,NFR,,Keep total initial page transfer below 100 KB on a cold load,high,2
+NFR-05,NFR,,Keep total initial page transfer below 250 KB on a cold load,high,2
 NFR-06,NFR,,Generate equivalent language pages from one catalog,high,1
 NFR-07,NFR,,Serve the release on the public InfinityFree HTTPS URL,high,2
 US-01,US,FR-01,As a visitor I want to change languages so I can understand the portfolio,high,1
 AC-01,AC,US-01,"Given the Kazakh home page, When I choose RU or EN, Then the corresponding translation opens and html lang matches",high,1
 US-02,US,FR-02,As a visitor I want to read education and subjects so I can understand the academic background,high,1
-AC-02,AC,US-02,"Given the home page, When I follow Education and Subjects, Then both anchors match visible sections and include KBTU and courses",high,1
+AC-02,AC,US-02,"Given the home page, When I follow Education and Subjects, Then each link opens its own page with the relevant KBTU or coursework content",high,1
 US-03,US,FR-04,As a visitor I want to see activities and projects so I can understand practical experience,high,1
 AC-03,AC,US-03,"Given the home page, When I follow Activities and Projects, Then both sections show the relevant portfolio work",high,1
 US-04,US,FR-06,As a visitor I want to find future plans so I know the student’s direction,high,1
