@@ -1,11 +1,13 @@
 # Deployment and launch evidence
 
-Status: awaiting an InfinityFree account and public HTTPS subdomain. No public launch date or deployed checks are recorded.
+Public launch date: 6 December 2026 (UTC+5).
+Public URL: https://togzhan-tsis01.free.nf/
+Repository: https://github.com/Togzhan077/tsis01-24B031098
 
-1. Upload index.html, ru.html, en.html and styles.css from src/ directly into the domain’s htdocs directory.
-2. Open the canonical HTTPS URL in a private window. Verify KK, RU and EN on desktop and a 375 px viewport, including menu links, contact and styling. Browser scripts can be run with `python3 tools/check_site.py https://YOUR-SUBDOMAIN/`.
-3. Save screenshots in docs/evidence/ as hosted-desktop-kk.png and hosted-mobile-en.png, plus the remaining locales where available. Capture the public URL and avoid dashboard, login and private details.
-4. Update submission.json with verified values, submission/02_Source.txt, submission/04_Demo.txt and this record. Record the launch date and evidence paths. Rebuild the report and presentation after updating the evidence.
-5. Commit, tag the final commit v1.0 and push the branch and tag. Commit IDs are recorded in the form using the resolved tag. The tag avoids a self-referential commit hash inside the release itself.
+Uploaded index.html, ru.html, en.html and styles.css to the InfinityFree htdocs directory. The file manager listed all four uploaded files. The public HTTPS URL opened in Chromium. Switching from Kazakh to Russian and then English loaded the expected document language, localized title, all eight content sections and the shared stylesheet. Each page fit the tested 1348 CSS pixel viewport.
 
-Hosting limits: activation time and SSL readiness depend on the hosting account. The website needs static file hosting only. Login and test credentials are unnecessary.
+The local 375 px browser checks are recorded in docs/tests.csv. The hosted 375 px run and hosted screenshots are pending. The browser's first visit added the hosting service's i=1 query parameter. The canonical submission URL is the HTTPS root.
+
+The site needs static file hosting only. Login and test credentials are unnecessary.
+
+The final v1.0 tag and 40-character commit SHA are pending final submission evidence. Teacher approval and peer observations require separate records.
