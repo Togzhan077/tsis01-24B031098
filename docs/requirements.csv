@@ -1,0 +1,28 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Switch between all three languages using visible controls,high,1
+FR-02,FR,,Read the introduction and education sections,high,1
+FR-03,FR,,Read selected subjects with short descriptions,high,1
+FR-04,FR,,Read activities and project leadership,high,1
+FR-05,FR,,Read project work and evidence of skills,high,1
+FR-06,FR,,Read future plans,high,1
+FR-07,FR,,Open the public GitHub profile,high,1
+FR-08,FR,,Read the privacy statement,high,2
+NFR-01,NFR,,No horizontal overflow at 375 CSS pixels,high,2
+NFR-02,NFR,,Reach and operate controls with the keyboard,high,2
+NFR-03,NFR,,"Declare UTF-8, language, title and responsive viewport",high,2
+NFR-04,NFR,,"Avoid private data, forms collecting data and client storage",high,1
+NFR-05,NFR,,Keep total initial page transfer below 100 KB on a cold load,high,2
+NFR-06,NFR,,Generate equivalent language pages from one catalog,high,1
+NFR-07,NFR,,Serve the release on the public InfinityFree HTTPS URL,high,2
+US-01,US,FR-01,As a visitor I want to change languages so I can understand the portfolio,high,1
+AC-01,AC,US-01,"Given the Kazakh home page, When I choose RU or EN, Then the corresponding translation opens and html lang matches",high,1
+US-02,US,FR-02,As a visitor I want to read education and subjects so I can understand the academic background,high,1
+AC-02,AC,US-02,"Given the home page, When I follow Education and Subjects, Then both anchors match visible sections and include KBTU and courses",high,1
+US-03,US,FR-04,As a visitor I want to see activities and projects so I can understand practical experience,high,1
+AC-03,AC,US-03,"Given the home page, When I follow Activities and Projects, Then both sections show the relevant portfolio work",high,1
+US-04,US,FR-06,As a visitor I want to find future plans so I know the student’s direction,high,1
+AC-04,AC,US-04,"Given the portfolio, When I follow Plans, Then a future goal appears in the selected language",high,1
+US-05,US,FR-07,As a visitor I want to find a professional contact so I can visit the public profile,high,1
+AC-05,AC,US-05,"Given the contact section, When I inspect the GitHub link, Then it targets the public HTTPS profile",high,1
+US-06,US,FR-08,As a visitor I want to check privacy so I know what the portfolio stores,high,2
+AC-06,AC,US-06,"Given the privacy section, When I read the disclosure, Then it describes the lack of tracking and contact data collection",high,2
