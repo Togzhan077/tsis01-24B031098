@@ -1,0 +1,4 @@
+URL: pending public InfinityFree HTTPS deployment
+Commit: v1.0
+Test credentials: not required
+Known limitations: Public deployment, peer usability test and teacher checkpoint records are pending.
