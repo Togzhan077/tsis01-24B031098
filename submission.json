@@ -2,7 +2,7 @@
   "student_id": "24B031098",
   "full_name": "Sauytbay Togzhan",
   "group": "Tue, 13 - 16",
-  "site_url": "",
+  "site_url": "https://togzhan-tsis01.free.nf/",
   "repo_url": "https://github.com/Togzhan077/tsis01-24B031098",
   "release_tag": "v1.0",
   "vibe_platform": "OpenAI Codex (ChatGPT Work)",
@@ -14,7 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "InfinityFree HTTPS deployment pending",
+    "Hosted mobile viewport and hosted screenshots not yet recorded",
     "Peer usability test and teacher feedback not yet recorded",
     "Six separate recorded AI exchanges not yet available"
   ]
