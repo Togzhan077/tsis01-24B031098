@@ -5,7 +5,7 @@
   "site_url": "https://togzhan-tsis01.free.nf/",
   "repo_url": "https://github.com/Togzhan077/tsis01-24B031098",
   "release_tag": "v1.0",
-  "vibe_platform": "OpenAI Codex (ChatGPT Work)",
+  "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -14,8 +14,6 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Hosted mobile viewport and hosted screenshots not yet recorded",
-    "Peer usability test and teacher feedback not yet recorded",
-    "Six separate recorded AI exchanges not yet available"
+    "Hosted measurements at exactly 375 CSS pixels were not independently verified. The physical iPhone review and local emulation are documented separately."
   ]
 }
