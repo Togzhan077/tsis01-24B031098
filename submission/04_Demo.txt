@@ -1,4 +1,4 @@
-URL: pending public InfinityFree HTTPS deployment
-Commit: v1.0
+URL: https://togzhan-tsis01.free.nf/
+Commit: v1.0 (pending final release)
 Test credentials: not required
-Known limitations: Public deployment, peer usability test and teacher checkpoint records are pending.
+Known limitations: Hosted mobile evidence, peer usability testing, and teacher feedback are pending.
