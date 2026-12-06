@@ -2,7 +2,9 @@ sequenceDiagram
   actor Visitor
   participant Browser
   participant Host
-  Visitor->>Browser: Choose a language
-  Browser->>Host: GET selected HTML page
+  Visitor->>Browser: Select portfolio navigation item
+  Browser->>Host: Request selected section
   Host-->>Browser: Localized HTML and shared CSS
-  Browser-->>Visitor: Display introduction and navigation
+  Visitor->>Browser: Select a different language
+  Browser->>Host: Request the same section in selected language
+  Host-->>Browser: Localized HTML and shared CSS

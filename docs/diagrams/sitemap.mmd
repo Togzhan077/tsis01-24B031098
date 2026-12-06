@@ -1,8 +1,7 @@
 flowchart TD
-  Entry[Portfolio] --> KK[Kazakh]
-  Entry --> RU[Russian]
-  Entry --> EN[English]
-  KK --> Sections[Eight shared sections]
-  RU --> Sections
-  EN --> Sections
-  Sections --> Contact[GitHub profile]
+  Home[Home in Kazakh, Russian or English] --> Academic[Education and coursework pages]
+  Home --> Portfolio[Experience, projects and plans pages]
+  Home --> Contact[Contact and privacy pages]
+  Academic --> Locale[Same section in another language]
+  Portfolio --> Locale
+  Contact --> Locale
