@@ -1,0 +1,119 @@
+{
+  "kk": {
+    "name": "Тоғжан Сауытбай",
+    "role": "ҚБТУ · IT студенті",
+    "skip": "Негізгі мазмұнға өту",
+    "language": "Сайт тілі",
+    "navigation": "Бөлімдер",
+    "summary": "ҚБТУ-да IT мамандығында оқимын. Веб-қосымшалар әзірлеуді үйреніп жүрмін және студенттерге бір-бірінен көмек алуға мүмкіндік беретін SkillSwap жобасында жұмыс істедім.",
+    "profile": "GitHub профилін ашу",
+    "sections": [
+      [
+        "Білім",
+        "Қазақстан-Британ техникалық университетінде (ҚБТУ) ақпараттық технологиялар мамандығында оқимын. Бұған дейін Көшкентал орта мектебінде оқыдым."
+      ],
+      [
+        "Өткен пәндер",
+        "Бағдарламалау негіздерінде C++ және Python қолдандым. Деректер құрылымдары мен алгоритмдер пәнінде ағаштар мен графтарды, дерекқор пәнінде SQL және кестелер арасындағы байланыстарды үйрендім."
+      ],
+      [
+        "Қызығушылықтар мен жетістіктер",
+        "Бос уақытымда Jazz Funk биімен айналысамын. Университетте SkillSwap командасын басқарып, жоба мақсатын және жұмыс жоспарын дайындауға үлес қостым."
+      ],
+      [
+        "Жобалар",
+        "SkillSwap — университет студенттерін оқу тапсырмасы бойынша көмектесе алатын басқа студентпен байланыстыруға арналған прототип. Жобада пайдаланушы сұранысы мен команда жоспарын әзірлеуге қатыстым."
+      ],
+      [
+        "Жоспарлар",
+        "Веб-қосымшалардың сервер жағын тереңірек үйреніп, дерекқормен жұмыс істейтін жобаларды әзірлегім келеді."
+      ],
+      [
+        "Байланыс",
+        "Оқу жобалары мен бірлескен жұмыс бойынша GitHub профиліме өте аласыз."
+      ],
+      [
+        "Құпиялық",
+        "Бұл сайт тіркелуді сұрамайды, байланыс деректерін жинамайды және аналитика қолданбайды. Хостинг провайдері кіру журналдарын жүргізуі мүмкін. GitHub сілтемесі сыртқы сайтқа апарады."
+      ]
+    ]
+  },
+  "ru": {
+    "name": "Тогжан Сауытбай",
+    "role": "КБТУ · студентка IT",
+    "skip": "Перейти к основному содержанию",
+    "language": "Язык сайта",
+    "navigation": "Разделы",
+    "summary": "Я учусь на IT-специальности в КБТУ. Изучаю разработку веб-приложений и работала над SkillSwap, проектом взаимопомощи студентов.",
+    "profile": "Открыть профиль GitHub",
+    "sections": [
+      [
+        "Образование",
+        "Я изучаю информационные технологии в Казахстанско-Британском техническом университете (КБТУ). До университета я училась в средней школе Кошкентал (Көшкентал)."
+      ],
+      [
+        "Пройденные предметы",
+        "На основах программирования я работала с C++ и Python. На структурах данных и алгоритмах изучала деревья и графы, а на базах данных — SQL и связи между таблицами."
+      ],
+      [
+        "Интересы и достижения",
+        "В свободное время занимаюсь Jazz Funk. В университете руководила командой SkillSwap и участвовала в постановке целей и разработке плана проекта."
+      ],
+      [
+        "Проекты",
+        "SkillSwap — прототип сервиса, который помогает студенту найти другого студента для помощи с учебной задачей. Я участвовала в разработке сценария подачи заявки и плана команды."
+      ],
+      [
+        "Планы",
+        "Хочу глубже изучить серверную разработку и создавать веб-приложения с базами данных."
+      ],
+      [
+        "Контакты",
+        "По вопросам учебных проектов и сотрудничества можно перейти в мой профиль на GitHub."
+      ],
+      [
+        "Конфиденциальность",
+        "Сайт не требует регистрации, не собирает контактные данные и не использует аналитику. Хостинг-провайдер может вести журналы посещений. Ссылка на GitHub ведёт на внешний сайт."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Togzhan Sauytbay",
+    "role": "KBTU · IT student",
+    "skip": "Skip to main content",
+    "language": "Site language",
+    "navigation": "Sections",
+    "summary": "I study IT at KBTU and am learning to build web applications. I worked on SkillSwap, a project that helps university students learn from each other.",
+    "profile": "Open GitHub profile",
+    "sections": [
+      [
+        "Education",
+        "I study Information Technology at Kazakh-British Technical University (KBTU). Before university, I attended Koshkental Secondary School (Көшкентал орта мектебі)."
+      ],
+      [
+        "Selected coursework",
+        "I used C++ and Python in programming fundamentals, studied trees and graphs in Data Structures and Algorithms, and learned SQL and table relationships in Databases."
+      ],
+      [
+        "Activities and achievements",
+        "I practise Jazz Funk in my free time. At university, I led the SkillSwap team and helped set the project goals and plan the work."
+      ],
+      [
+        "Projects",
+        "SkillSwap is a prototype that helps university students find a peer who can help them with a specific task. I helped design the request flow and plan the team's work."
+      ],
+      [
+        "Future plans",
+        "I want to learn more about backend development and build web applications backed by databases."
+      ],
+      [
+        "Contact",
+        "Visit my GitHub profile for academic projects and collaboration."
+      ],
+      [
+        "Privacy",
+        "This site requires no account, collects no contact details and uses no analytics. The hosting provider may keep access logs. The GitHub link opens an external site."
+      ]
+    ]
+  }
+}
