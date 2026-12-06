@@ -213,7 +213,7 @@ def panels(title, items, notes):
 
 panels("Two iterations shaped the portfolio", [
     ("Baseline", "Define the audience, scope, requirements, privacy boundaries and acceptance criteria."),
-    ("Prototype", "Generate three pages from one translation catalog. Add semantic sections and responsive CSS."),
+    ("Prototype", "Generate separate pages for each section and language from one translation catalog."),
     ("Quality", "Check language, navigation, layout and privacy. Record the observed results and pending release work."),
 ], "First I planned the content and privacy. Then I built the pages and checked the main requirements.")
 
@@ -224,7 +224,7 @@ if screenshot.exists():
     image_to_slide(feature, screenshot, 5.32, 1.95, 7.26, 4.7)
 else:
     box(feature, 5.4, 2.0, 7.1, 3.9, "#efe3d6")
-    textbox(feature, "Architecture summary", "Translation catalog\n↓\nThree static HTML pages\n↓\nOne shared stylesheet", 5.8, 2.48, 6.4, 3, 25, ACCENT)
+    textbox(feature, "Architecture summary", "Translation catalog\n↓\n24 static HTML pages\n↓\nOne shared stylesheet", 5.8, 2.48, 6.4, 3, 25, ACCENT)
 feature.notes_slide.notes_text_frame.text = "I can switch languages at the top of each page. The same sections are available in every language."
 
 panels("Static pages reduce deployment complexity", [

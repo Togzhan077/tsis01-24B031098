@@ -1,119 +1,101 @@
 {
   "kk": {
     "name": "Тоғжан Сауытбай",
-    "role": "ҚБТУ · IT студенті",
+    "role": "ҚБТУ · IT · 3-курс",
     "skip": "Негізгі мазмұнға өту",
     "language": "Сайт тілі",
     "navigation": "Бөлімдер",
-    "summary": "ҚБТУ-да IT мамандығында оқимын. Веб-қосымшалар әзірлеуді үйреніп жүрмін және студенттерге бір-бірінен көмек алуға мүмкіндік беретін SkillSwap жобасында жұмыс істедім.",
+    "home": "Басты бет",
+    "summary": "ҚБТУ-да IT мамандығының 3-курсында оқимын, қазір 5-семестрді аяқтап жатырмын. SkillSwap жобасын басқарамын, гүл бизнесінде жұмыс істеймін және UI/UX дизайнын үйренуді бастадым.",
+    "portrait": "Тоғжан Сауытбайдың портреті",
     "profile": "GitHub профилін ашу",
+    "projectNames": ["SkillSwap", "Онлайн дүкен"],
+    "projectDescriptions": ["Студенттерді оқу тапсырмасы бойынша көмектесе алатын құрдастарымен байланыстыратын стартап прототипі. Project Lead ретінде команда жұмысын үйлестіріп, жобаның мақсаты мен жұмыс жоспарын әзірлеуге қатыстым.", "Веб-әзірлеу пәні аясында командамен бірге онлайн дүкен жасадық. Бұл оқу жобасы веб-интерфейсті әзірлеуді практикада үйренуге көмектесті."],
+    "projectLink": "SkillSwap репосын ашу",
+    "hobbies": ["Jazz Funk", "Волейбол", "Жүзу", "Саяхаттау"],
+    "semester": "семестр",
+    "current": "Аяқтап жатырмын",
+    "courses": [
+      ["Бағдарламалау принциптері 1", "Математикалық талдау 1", "Ағылшын тілі", "Әлеуметтік-саяси білім модулі", "Инженерлерге арналған сызықтық алгебра", "Ақпараттық-коммуникациялық технологиялар"],
+      ["Бағдарламалау принциптері 2", "Математикалық талдау 2", "Ағылшын тілі", "Қазақстан тарихы", "Дискретті құрылымдар"],
+      ["Статистика", "Дерекқорлар", "Алгоритмдер және деректер құрылымдары", "Физика 1", "Қазақ (орыс) тілі", "Дене шынықтыру"],
+      ["Веб-әзірлеу", "Операциялық жүйелер және жүйелік бағдарламалау", "Объектіге бағытталған бағдарламалау және жобалау", "Таңдау пәні 1", "Қазақ (орыс) тілі", "Дене шынықтыру"],
+      ["Философия", "Дифференциалдық теңдеулер", "Бағдарламалық инженерия", "Таңдау пәні 2", "Электротехника негіздері 1", "Компьютер архитектурасы"]
+    ],
     "sections": [
-      [
-        "Білім",
-        "Қазақстан-Британ техникалық университетінде (ҚБТУ) ақпараттық технологиялар мамандығында оқимын. Бұған дейін Көшкентал орта мектебінде оқыдым."
-      ],
-      [
-        "Өткен пәндер",
-        "Бағдарламалау негіздерінде C++ және Python қолдандым. Деректер құрылымдары мен алгоритмдер пәнінде ағаштар мен графтарды, дерекқор пәнінде SQL және кестелер арасындағы байланыстарды үйрендім."
-      ],
-      [
-        "Қызығушылықтар мен жетістіктер",
-        "Бос уақытымда Jazz Funk биімен айналысамын. Университетте SkillSwap командасын басқарып, жоба мақсатын және жұмыс жоспарын дайындауға үлес қостым."
-      ],
-      [
-        "Жобалар",
-        "SkillSwap — университет студенттерін оқу тапсырмасы бойынша көмектесе алатын басқа студентпен байланыстыруға арналған прототип. Жобада пайдаланушы сұранысы мен команда жоспарын әзірлеуге қатыстым."
-      ],
-      [
-        "Жоспарлар",
-        "Веб-қосымшалардың сервер жағын тереңірек үйреніп, дерекқормен жұмыс істейтін жобаларды әзірлегім келеді."
-      ],
-      [
-        "Байланыс",
-        "Оқу жобалары мен бірлескен жұмыс бойынша GitHub профиліме өте аласыз."
-      ],
-      [
-        "Құпиялық",
-        "Бұл сайт тіркелуді сұрамайды, байланыс деректерін жинамайды және аналитика қолданбайды. Хостинг провайдері кіру журналдарын жүргізуі мүмкін. GitHub сілтемесі сыртқы сайтқа апарады."
-      ]
+      ["Білім", "Қазақстан-Британ техникалық университеті (ҚБТУ), IT мамандығы, 3-курс. Қазір 5-семестрді аяқтап жатырмын. Бұған дейін Көшкентал орта мектебінде оқыдым."],
+      ["Пәндер", "ҚБТУ-дың 6B06102 оқу жоспары бойынша 1–5-семестр пәндері. Оқу жоспарында таңдау пәндерінің нақты атаулары көрсетілмеген."],
+      ["Тәжірибе және хобби", "Гүл бизнесінде бизнес-ассистент болып жұмыс істеймін және маркетинг міндеттерінің бір бөлігін атқарамын. SkillSwap стартапында Project Lead рөліндемін. Қосымша таргетолог мамандығын оқып жүрмін."],
+      ["Жобалар", "Стартап және веб-әзірлеу бойынша командалық жобаларым."],
+      ["Жоспарлар", "UI/UX дизайнер болғым келеді және осы бағытта жұмыс істей бастадым. Алғашқы мақсатым — интерфейс макеттерін жасап, дизайн шешімдерімді портфолиоға жинау."],
+      ["Байланыс", "Жобалар мен бірлескен жұмыс бойынша GitHub-тан таба аласың."],
+      ["Құпиялық", "Сайт тіркелуді сұрамайды, байланыс деректерін жинамайды және аналитика қолданбайды. Өзім ұсынған портретті жариялауға рұқсат бердім. Хостинг провайдері кіру журналдарын жүргізуі мүмкін."]
     ]
   },
   "ru": {
     "name": "Тогжан Сауытбай",
-    "role": "КБТУ · студентка IT",
+    "role": "КБТУ · IT · 3-й курс",
     "skip": "Перейти к основному содержанию",
     "language": "Язык сайта",
     "navigation": "Разделы",
-    "summary": "Я учусь на IT-специальности в КБТУ. Изучаю разработку веб-приложений и работала над SkillSwap, проектом взаимопомощи студентов.",
+    "home": "Главная",
+    "summary": "Учусь на 3-м курсе IT в КБТУ и заканчиваю 5-й семестр. Руковожу проектом SkillSwap, работаю в цветочном бизнесе и начинаю осваивать UI/UX-дизайн.",
+    "portrait": "Портрет Тогжан Сауытбай",
     "profile": "Открыть профиль GitHub",
+    "projectNames": ["SkillSwap", "Интернет-магазин"],
+    "projectDescriptions": ["Прототип стартапа, который помогает студентам найти сверстника для помощи с учебной задачей. Как Project Lead я координировала работу команды и участвовала в постановке целей и планировании.", "В рамках курса веб-разработки мы в команде создали интернет-магазин. Учебный проект помог мне применить навыки разработки веб-интерфейса на практике."],
+    "projectLink": "Открыть репозиторий SkillSwap",
+    "hobbies": ["Jazz Funk", "Волейбол", "Плавание", "Путешествия"],
+    "semester": "семестр",
+    "current": "Завершаю",
+    "courses": [
+      ["Принципы программирования 1", "Математический анализ 1", "Английский язык", "Модуль социально-политических знаний", "Линейная алгебра для инженеров", "Информационно-коммуникационные технологии"],
+      ["Принципы программирования 2", "Математический анализ 2", "Английский язык", "История Казахстана", "Дискретные структуры"],
+      ["Статистика", "Базы данных", "Алгоритмы и структуры данных", "Физика 1", "Казахский (русский) язык", "Физическая культура"],
+      ["Веб-разработка", "Операционные системы и системное программирование", "Объектно-ориентированное программирование и проектирование", "Дисциплина по выбору 1", "Казахский (русский) язык", "Физическая культура"],
+      ["Философия", "Дифференциальные уравнения", "Программная инженерия", "Дисциплина по выбору 2", "Основы электротехники 1", "Архитектура компьютеров"]
+    ],
     "sections": [
-      [
-        "Образование",
-        "Я изучаю информационные технологии в Казахстанско-Британском техническом университете (КБТУ). До университета я училась в средней школе Кошкентал (Көшкентал)."
-      ],
-      [
-        "Пройденные предметы",
-        "На основах программирования я работала с C++ и Python. На структурах данных и алгоритмах изучала деревья и графы, а на базах данных — SQL и связи между таблицами."
-      ],
-      [
-        "Интересы и достижения",
-        "В свободное время занимаюсь Jazz Funk. В университете руководила командой SkillSwap и участвовала в постановке целей и разработке плана проекта."
-      ],
-      [
-        "Проекты",
-        "SkillSwap — прототип сервиса, который помогает студенту найти другого студента для помощи с учебной задачей. Я участвовала в разработке сценария подачи заявки и плана команды."
-      ],
-      [
-        "Планы",
-        "Хочу глубже изучить серверную разработку и создавать веб-приложения с базами данных."
-      ],
-      [
-        "Контакты",
-        "По вопросам учебных проектов и сотрудничества можно перейти в мой профиль на GitHub."
-      ],
-      [
-        "Конфиденциальность",
-        "Сайт не требует регистрации, не собирает контактные данные и не использует аналитику. Хостинг-провайдер может вести журналы посещений. Ссылка на GitHub ведёт на внешний сайт."
-      ]
+      ["Образование", "Казахстанско-Британский технический университет (КБТУ), специальность IT, 3-й курс. Сейчас заканчиваю 5-й семестр. До университета училась в средней школе Кошкентал (Көшкентал)."],
+      ["Предметы", "Предметы 1–5 семестров по учебному плану КБТУ 6B06102. Конкретные названия дисциплин по выбору в плане не указаны."],
+      ["Опыт и увлечения", "Работаю бизнес-ассистентом в цветочном бизнесе и выполняю часть маркетинговых задач. В стартапе SkillSwap отвечаю за проект как Project Lead. Дополнительно учусь на таргетолога."],
+      ["Проекты", "Мои командные проекты в стартапе и веб-разработке."],
+      ["Планы", "Хочу стать UI/UX-дизайнером и уже начала работать в этом направлении. Первая цель — создавать макеты интерфейсов и собирать свои дизайн-решения в портфолио."],
+      ["Контакты", "Найти меня для обсуждения проектов и сотрудничества можно на GitHub."],
+      ["Конфиденциальность", "Сайт не требует регистрации, не собирает контактные данные и не использует аналитику. Я предоставила портрет и согласилась на его публикацию. Хостинг-провайдер может вести журналы посещений."]
     ]
   },
   "en": {
     "name": "Togzhan Sauytbay",
-    "role": "KBTU · IT student",
+    "role": "KBTU · IT · Year 3",
     "skip": "Skip to main content",
     "language": "Site language",
     "navigation": "Sections",
-    "summary": "I study IT at KBTU and am learning to build web applications. I worked on SkillSwap, a project that helps university students learn from each other.",
+    "home": "Home",
+    "summary": "I am a third-year IT student at KBTU, finishing my fifth semester. I lead the SkillSwap project, work in the flower business, and am starting to develop my UI/UX design skills.",
+    "portrait": "Portrait of Togzhan Sauytbay",
     "profile": "Open GitHub profile",
+    "projectNames": ["SkillSwap", "Online store"],
+    "projectDescriptions": ["A startup prototype that connects university students with peers who can help with a study task. As Project Lead, I coordinated the team and helped define the goals and plan the work.", "My team built an online store for our Web Development course. It gave me practical experience building a web interface."],
+    "projectLink": "View the SkillSwap repository",
+    "hobbies": ["Jazz Funk", "Volleyball", "Swimming", "Travel"],
+    "semester": "Semester",
+    "current": "Currently finishing",
+    "courses": [
+      ["Programming Principles 1", "Calculus 1", "English", "Module of Socio-Political Knowledge", "Linear Algebra for Engineers", "Information and Communication Technology"],
+      ["Programming Principles 2", "Calculus 2", "English", "History of Kazakhstan", "Discrete Structures"],
+      ["Statistics", "Databases", "Algorithms and Data Structures", "Physics 1", "Kazakh (Russian) Language", "Physical Education"],
+      ["Web Development", "Operating Systems and System Programming", "Object-Oriented Programming and Design", "Elective Discipline 1", "Kazakh (Russian) Language", "Physical Education"],
+      ["Philosophy", "Differential Equations", "Software Engineering", "Elective Discipline 2", "Foundations of Electrical Engineering 1", "Computer Architecture"]
+    ],
     "sections": [
-      [
-        "Education",
-        "I study Information Technology at Kazakh-British Technical University (KBTU). Before university, I attended Koshkental Secondary School (Көшкентал орта мектебі)."
-      ],
-      [
-        "Selected coursework",
-        "I used C++ and Python in programming fundamentals, studied trees and graphs in Data Structures and Algorithms, and learned SQL and table relationships in Databases."
-      ],
-      [
-        "Activities and achievements",
-        "I practise Jazz Funk in my free time. At university, I led the SkillSwap team and helped set the project goals and plan the work."
-      ],
-      [
-        "Projects",
-        "SkillSwap is a prototype that helps university students find a peer who can help them with a specific task. I helped design the request flow and plan the team's work."
-      ],
-      [
-        "Future plans",
-        "I want to learn more about backend development and build web applications backed by databases."
-      ],
-      [
-        "Contact",
-        "Visit my GitHub profile for academic projects and collaboration."
-      ],
-      [
-        "Privacy",
-        "This site requires no account, collects no contact details and uses no analytics. The hosting provider may keep access logs. The GitHub link opens an external site."
-      ]
+      ["Education", "I am a third-year Information Technology student at Kazakh-British Technical University (KBTU), finishing my fifth semester. I attended Koshkental Secondary School before university."],
+      ["Coursework", "Semesters 1–5 from the KBTU 6B06102 curriculum. The plan does not specify the names of the electives."],
+      ["Experience and interests", "I work as a business assistant in the flower industry and take on some marketing responsibilities. I am the Project Lead at SkillSwap and am also studying paid social advertising."],
+      ["Projects", "Team projects from startup work and my Web Development course."],
+      ["Future plans", "I want to become a UI/UX designer and have started working toward that goal. My first step is to build interface mockups and document my design decisions in a portfolio."],
+      ["Contact", "You can find me on GitHub to discuss projects and collaboration."],
+      ["Privacy", "This site requires no account, collects no contact details and uses no analytics. I supplied and approved the portrait for publication. The hosting provider may keep access logs."]
     ]
   }
 }
