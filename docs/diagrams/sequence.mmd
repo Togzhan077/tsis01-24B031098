@@ -1,0 +1,8 @@
+sequenceDiagram
+  actor Visitor
+  participant Browser
+  participant Host
+  Visitor->>Browser: Choose a language
+  Browser->>Host: GET selected HTML page
+  Host-->>Browser: Localized HTML and shared CSS
+  Browser-->>Visitor: Display introduction and navigation

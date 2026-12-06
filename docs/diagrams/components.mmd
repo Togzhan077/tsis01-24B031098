@@ -1,0 +1,6 @@
+flowchart TD
+  Content[Translation catalog] --> Build[Static generator]
+  Build --> Pages[Three HTML pages]
+  Pages --> Host[Static host]
+  CSS[Shared CSS] --> Host
+  Host --> Browser[Visitor browser]
