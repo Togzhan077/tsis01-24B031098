@@ -1,6 +1,6 @@
 # TSIS #01 · Togzhan Sauytbay
 
-A personal portfolio for the Software Engineering course, in Kazakh, Russian and English. The site covers KBTU education, coursework, activities, SkillSwap, plans, contact and privacy.
+A personal portfolio for the Software Engineering course, in Kazakh, Russian and English. The eight sections have separate URLs in each language. The site covers KBTU education, coursework, activities, SkillSwap, plans, contact and privacy.
 
 ## Run locally
 
